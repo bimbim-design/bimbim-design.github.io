@@ -96,6 +96,65 @@ window.SITE = {
 
 window.CASES = [
   {
+    slug: "madre-kitchen",
+    title: "Madre Kitchen: Self-serve Ordering for a Home Bakery",
+    tagline: "Designed and shipped a zero-cost catalog and ordering site for my wife's home bakery: customers build their own order, pay with QRIS and send it to WhatsApp in one tap.",
+    company: "Madre Kitchen · Side project",
+    year: "2026",
+    role: "Product Designer & Builder (end-to-end)",
+    team: "Me, with the owner (my wife) as stakeholder",
+    platform: "Responsive web + admin tool",
+    tags: ["Product Design", "Side Project"],
+    highlight: "Rp0 running cost",
+    cover: "assets/img/mk-cover.jpg",
+    link: { label: "Visit madre-kitchen.vercel.app", url: "https://madre-kitchen.vercel.app/" },
+    overview: "Madre Kitchen is my wife's home bakery in Jatikramat, Bekasi. It sells brownies, cakes and savory dishes by weekly pre-order (PO every Wednesday), mostly through Instagram and WhatsApp.",
+    problem: [
+      "Orders arrived as free-form chats, so the menu and prices had to be re-sent again and again.",
+      "Every order had to be recapped by hand: items, totals, pickup or courier, address.",
+      "Payment confirmation and invoices were manual, which piled up on busy PO days.",
+      "No budget for paid tools, subscriptions or a payment gateway."
+    ],
+    objectives: [
+      "One link that shows this week's menu, prices and PO schedule.",
+      "Let customers build their own order and send it in a ready-to-process format.",
+      "Make paying easy with QRIS, without a payment gateway.",
+      "Keep running cost at zero and the menu easy to update without code."
+    ],
+    contribution: [
+      "Mapped the PO flow with the owner, from first chat to Wednesday delivery.",
+      "Set a bold, sticker-style visual direction based on Madre's own logo and Instagram look.",
+      "Designed the customer flow: menu, cart, checkout to WhatsApp, QRIS payment.",
+      "Built and shipped the site as plain HTML, CSS and JS on GitHub + Vercel.",
+      "Designed an admin invoice tool and analytics-ready event tracking for the order funnel."
+    ],
+    process: ["Map the PO flow", "Brand-led visual direction", "Menu & cart UX", "WhatsApp + QRIS checkout", "Admin invoice tool", "Ship on GitHub + Vercel"],
+    solution: [
+      "Weekly PO menu with category filters (Cup Series, Box & Loyang, Savory) and size variants with their own price.",
+      "A cart that remembers items and asks only what matters: name, pickup or courier, address and notes.",
+      "One tap sends a pre-formatted WhatsApp message with items, total, order code, delivery method and payment status.",
+      "Pickup orders can pay right away: the site turns the shop's static QRIS into a QR with the exact amount locked in.",
+      "Courier orders pay later: the admin confirms shipping cost, then sends an invoice with QRIS.",
+      "Admin invoice tool: paste the WhatsApp order, it reads the items, adds shipping, discount or down payment, and exports PNG or PDF.",
+      "All menu content lives in one data file, so prices and items can be edited from GitHub's web editor."
+    ],
+    impact: [
+      { value: "Rp0", label: "Monthly running cost (GitHub + Vercel free tier)" },
+      { value: "1 tap", label: "From cart to a ready-to-process WhatsApp order" },
+      { value: "3 steps", label: "Pick menu → send via WhatsApp → wait for Wednesday" },
+      { value: "13", label: "Menu items managed from one data file" }
+    ],
+    takeaway: "For a small business, the best flow is the one customers already use. WhatsApp stayed the channel; the site just removes the back-and-forth around it.",
+    gallery: [
+      { src: "assets/img/mk-cover.jpg", caption: "Madre Kitchen website on desktop" },
+      { src: "assets/img/mk-phone.jpg", caption: "Mobile-first: most customers order from their phone" },
+      { src: "assets/img/mk-flow.jpg", caption: "Order flow: cart, checkout details and QRIS with the amount locked in (QR blurred)" },
+      { src: "assets/img/mk-desktop.jpg", caption: "Hero and weekly PO menu with category filters" },
+      { src: "assets/img/mk-invoice.jpg", caption: "Admin invoice tool: paste a WhatsApp order, get an invoice (payment details blurred)" },
+      { src: "assets/img/mk-sections.jpg", caption: "Why Madre, how to order, and Instagram sections" }
+    ]
+  },
+  {
     slug: "myxl-fun-revamp",
     title: "Revamp myXL FUN Landing Page",
     tagline: "Turned a plain entertainment page into a promo-driven hub, lifting active users by 65% in one month.",
@@ -250,65 +309,6 @@ window.CASES = [
       { src: "assets/img/az-2.jpg", caption: "Inspector app" },
       { src: "assets/img/az-3.jpg", caption: "Dealer auction web" },
       { src: "assets/img/az-5.jpg", caption: "Press coverage and customer reviews" }
-    ]
-  },
-  {
-    slug: "madre-kitchen",
-    title: "Madre Kitchen: Self-serve Ordering for a Home Bakery",
-    tagline: "Designed and shipped a zero-cost catalog and ordering site for my wife's home bakery: customers build their own order, pay with QRIS and send it to WhatsApp in one tap.",
-    company: "Madre Kitchen · Side project",
-    year: "2026",
-    role: "Product Designer & Builder (end-to-end)",
-    team: "Me, with the owner (my wife) as stakeholder",
-    platform: "Responsive web + admin tool",
-    tags: ["Product Design", "Side Project"],
-    highlight: "Rp0 running cost",
-    cover: "assets/img/mk-cover.jpg",
-    link: { label: "Visit madre-kitchen.vercel.app", url: "https://madre-kitchen.vercel.app/" },
-    overview: "Madre Kitchen is my wife's home bakery in Jatikramat, Bekasi. It sells brownies, cakes and savory dishes by weekly pre-order (PO every Wednesday), mostly through Instagram and WhatsApp.",
-    problem: [
-      "Orders arrived as free-form chats, so the menu and prices had to be re-sent again and again.",
-      "Every order had to be recapped by hand: items, totals, pickup or courier, address.",
-      "Payment confirmation and invoices were manual, which piled up on busy PO days.",
-      "No budget for paid tools, subscriptions or a payment gateway."
-    ],
-    objectives: [
-      "One link that shows this week's menu, prices and PO schedule.",
-      "Let customers build their own order and send it in a ready-to-process format.",
-      "Make paying easy with QRIS, without a payment gateway.",
-      "Keep running cost at zero and the menu easy to update without code."
-    ],
-    contribution: [
-      "Mapped the PO flow with the owner, from first chat to Wednesday delivery.",
-      "Set a bold, sticker-style visual direction based on Madre's own logo and Instagram look.",
-      "Designed the customer flow: menu, cart, checkout to WhatsApp, QRIS payment.",
-      "Built and shipped the site as plain HTML, CSS and JS on GitHub + Vercel.",
-      "Designed an admin invoice tool and analytics-ready event tracking for the order funnel."
-    ],
-    process: ["Map the PO flow", "Brand-led visual direction", "Menu & cart UX", "WhatsApp + QRIS checkout", "Admin invoice tool", "Ship on GitHub + Vercel"],
-    solution: [
-      "Weekly PO menu with category filters (Cup Series, Box & Loyang, Savory) and size variants with their own price.",
-      "A cart that remembers items and asks only what matters: name, pickup or courier, address and notes.",
-      "One tap sends a pre-formatted WhatsApp message with items, total, order code, delivery method and payment status.",
-      "Pickup orders can pay right away: the site turns the shop's static QRIS into a QR with the exact amount locked in.",
-      "Courier orders pay later: the admin confirms shipping cost, then sends an invoice with QRIS.",
-      "Admin invoice tool: paste the WhatsApp order, it reads the items, adds shipping, discount or down payment, and exports PNG or PDF.",
-      "All menu content lives in one data file, so prices and items can be edited from GitHub's web editor."
-    ],
-    impact: [
-      { value: "Rp0", label: "Monthly running cost (GitHub + Vercel free tier)" },
-      { value: "1 tap", label: "From cart to a ready-to-process WhatsApp order" },
-      { value: "3 steps", label: "Pick menu → send via WhatsApp → wait for Wednesday" },
-      { value: "13", label: "Menu items managed from one data file" }
-    ],
-    takeaway: "For a small business, the best flow is the one customers already use. WhatsApp stayed the channel; the site just removes the back-and-forth around it.",
-    gallery: [
-      { src: "assets/img/mk-cover.jpg", caption: "Madre Kitchen website on desktop" },
-      { src: "assets/img/mk-phone.jpg", caption: "Mobile-first: most customers order from their phone" },
-      { src: "assets/img/mk-flow.jpg", caption: "Order flow: cart, checkout details and QRIS with the amount locked in (QR blurred)" },
-      { src: "assets/img/mk-desktop.jpg", caption: "Hero and weekly PO menu with category filters" },
-      { src: "assets/img/mk-invoice.jpg", caption: "Admin invoice tool: paste a WhatsApp order, get an invoice (payment details blurred)" },
-      { src: "assets/img/mk-sections.jpg", caption: "Why Madre, how to order, and Instagram sections" }
     ]
   },
   {
